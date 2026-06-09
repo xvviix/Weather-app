@@ -101,9 +101,4 @@ weather_app/
 - [ ] Auto-detect location via IP
 - [ ] Unit toggle (°C / °F)
 - [ ] Weather condition backgrounds
-
----
-
-## 📜 License
-
-MIT — free to use and modify.
+    

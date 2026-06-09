@@ -27,7 +27,7 @@ A clean, real-time desktop weather application built with Python and Tkinter, us
 │                                          │
 │  [ Enter city name…        ] [ Search ]  │
 │                                          │
-│  ☀️  24°C                               │
+│     ☀️  24°C                            | 
 │      Clear sky                           │
 │  Tehran, IR                              │
 │  Local time: Tuesday, 09 Jun 2026  14:32 │

@@ -2,7 +2,7 @@
 
 A clean, real-time desktop weather application built with Python and Tkinter, using the OpenWeatherMap API to fetch live weather data for any city in the world.
 
-> **Day 2** of my portfolio challenge — building one Python project per day to develop real-world skills.
+> **Day 3** of my portfolio challenge — building one Python project per day to develop real-world skills.
 
 ---
 
